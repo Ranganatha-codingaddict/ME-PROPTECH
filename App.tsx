@@ -5,6 +5,7 @@ import { About } from './components/About';
 import { Features } from './components/Features';
 import { Speakers } from './components/Speakers';
 import { Topics } from './components/Topics';
+import { Timeline } from './components/Timeline';
 import { Sponsorship } from './components/Sponsorship';
 import { Footer } from './components/Footer';
 import { Modal } from './components/ui/Modal';
@@ -24,6 +25,7 @@ function App() {
         <About />
         <Features />
         <Speakers />
+        <Timeline />
         <Topics />
         <Sponsorship onContactClick={openModal} />
       </main>

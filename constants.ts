@@ -14,12 +14,13 @@ import {
   PieChart,
   Hammer
 } from 'lucide-react';
-import { ListItem, Topic, WhyAttendReason, Speaker } from './types';
+import { ListItem, Topic, WhyAttendReason, Speaker, TimelineItem } from './types';
 
 export const NAV_LINKS = [
   { label: 'About', href: '#about' },
   { label: 'Why Attend', href: '#why-attend' },
   { label: 'Speakers', href: '#speakers' },
+  { label: 'Agenda', href: '#agenda' },
   { label: 'Topics', href: '#topics' },
   { label: 'Sponsorship', href: '#sponsorship' },
 ];
@@ -140,5 +141,53 @@ export const SPONSOR_REASONS = [
   {
     title: "Brand Positioning",
     text: "Establish, strengthen and re-position your brand in front of business owners & technology leaders who are looking to re-align their digital transformation strategies."
+  }
+];
+
+export const TIMELINE_DATA: TimelineItem[] = [
+  {
+    id: 1,
+    day: "Day 1",
+    date: "May 23",
+    time: "09:00 AM",
+    title: "Registration & Welcome Networking",
+    description: "Collect your badge, enjoy welcome refreshments, and connect with early arrivals in the main foyer.",
+    category: "Networking"
+  },
+  {
+    id: 2,
+    day: "Day 1",
+    date: "May 23",
+    time: "10:30 AM",
+    title: "Opening Keynote: Vision 2030",
+    description: "The State of Proptech in the Middle East: Unveiling the strategic roadmap for digital transformation in real estate.",
+    category: "Keynote"
+  },
+  {
+    id: 3,
+    day: "Day 1",
+    date: "May 23",
+    time: "02:00 PM",
+    title: "Panel: Smart Cities & Sustainability",
+    description: "Industry leaders discuss how IoT and AI are driving the sustainable smart cities of tomorrow.",
+    category: "Panel"
+  },
+  {
+    id: 4,
+    day: "Day 2",
+    date: "May 24",
+    time: "10:00 AM",
+    title: "Tech Showcase & Workshops",
+    description: "Hands-on demonstrations of the latest blockchain property ledgers and VR viewing tools.",
+    category: "Workshop"
+  },
+  {
+    id: 5,
+    day: "Day 2",
+    date: "May 24",
+    time: "03:00 PM",
+    title: "Innovation Awards Ceremony",
+    description: "Recognizing the most disruptive startups and visionary leaders in the regional ecosystem.",
+    category: "Event"
   }
 ];

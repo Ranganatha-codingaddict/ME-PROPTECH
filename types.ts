@@ -31,6 +31,16 @@ export interface Speaker {
   image: string;
 }
 
+export interface TimelineItem {
+  id: number;
+  day: string;
+  date: string;
+  time: string;
+  title: string;
+  description: string;
+  category: 'Keynote' | 'Panel' | 'Networking' | 'Workshop' | 'Event';
+}
+
 export interface SectionProps {
   id?: string;
   className?: string;
